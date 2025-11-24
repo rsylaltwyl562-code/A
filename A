@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Page – Mobile + Desktop</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    /* صندوق نسخة الجوال */
+    .phone-view {
+        width: 360px;
+        border: 2px solid #000;
+        border-radius: 25px;
+        padding: 20px;
+        background: #fff;
+    }
+
+    /* صندوق نسخة الكمبيوتر */
+    .desktop-view {
+        width: 500px;
+        border: 2px solid #000;
+        border-radius: 20px;
+        padding: 25px;
+        background: #fff;
+    }
+
+    img {
+        width: 180px;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    p {
+        text-align: center;
+        color: #333;
+    }
+
+    .price {
+        margin-top: 20px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    button {
+        display: block;
+        width: 80%;
+        padding: 10px;
+        margin: 20px auto 0;
+        border: 2px solid #000;
+        background: #fff;
+        cursor: pointer;
+        border-radius: 10px;
+        font-size: 16px;
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- نسخة الجوال -->
+    <div class="phone-view">
+        <h3>Product Page Design – Apple AirPods Sketch</h3>
+        <img src="IMAGE_URL_HERE">
+        <h2>Apple AirPods</h2>
+        <p>Product Description</p>
+        <hr>
+        <p class="price">1,000 <span>SAR</span></p>
+        <button>إضافة للسلة</button>
+    </div>
+
+    <!-- نسخة الشاشة الكبيرة -->
+    <div class="desktop-view">
+        <h3>Product Page Design – Apple AirPods Sketch</h3>
+        <div style="display: flex; gap: 20px;">
+            <img src="IMAGE_URL_HERE" style="width:220px;">
+            <div>
+                <h2>Apple AirPods</h2>
+                <p>Product Description</p>
+                <hr>
+                <p class="price">1,000 <span>SAR</span></p>
+                <button>إضافة للسلة</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
